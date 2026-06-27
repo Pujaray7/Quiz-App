@@ -1,0 +1,170 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#0f172a;
+}
+
+.container{
+    width:100%;
+    padding:20px;
+}
+
+.quiz-box{
+    max-width:600px;
+    margin:auto;
+    background:#1e293b;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+h1{
+    color:white;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.question-count{
+    color:#94a3b8;
+    margin-bottom:20px;
+}
+
+.question{
+    color:white;
+    margin-bottom:30px;
+    line-height:1.5;
+}
+
+.options{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.option{
+    background:#334155;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:12px;
+    cursor:pointer;
+    text-align:left;
+    font-size:16px;
+    transition:.3s;
+}
+
+.option:hover{
+    background:#475569;
+}
+
+.next-btn{
+    width:100%;
+    margin-top:30px;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#2563eb;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+.submit-btn{
+    width:100%;
+    margin-top:30px;
+  
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#1a6c39;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+.next-btn:hover{
+    background:#1d4ed8;
+}
+.option.selected {
+    background-color: green;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#121212;
+    font-family:Arial, sans-serif;
+}
+
+.score-container{
+    text-align:center;
+}
+
+.score-card{
+    margin-top:20px;
+    width:350px;
+    padding:40px;
+    background:#1e1e1e;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(255,255,255,0.1);
+    color:white;
+}
+
+.score-card h2{
+    font-size:2rem;
+    margin-bottom:20px;
+}
+
+.score{
+    font-size:4rem;
+    color:#4CAF50;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.message{
+    font-size:1.2rem;
+    color:#bbb;
+    margin-bottom:30px;
+}
+
+.restart-btn{
+    padding:15px 30px;
+    border:none;
+    border-radius:10px;
+    background:#4CAF50;
+    color:white;
+    font-size:1.5rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.restart-btn:hover{
+    background:#3d9140;
+}
+.timer-img{
+    width:30px;
+    height: 30px;
+}
+.question-header{
+    display:flex;
+    justify-content: space-between;
+    
+}
